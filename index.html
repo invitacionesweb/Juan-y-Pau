@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUAN Y PAU</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.6.0/font/bootstrap-icons.css" integrity="sha384-7ynz3n3tAGNUYFZD3cWe5PDcE36xj85vyFkawcF6tIwxvIecqKvfwLiaFdizhPpN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelementplayer.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <div class="audiodiv">
+        <audio id="myAudio" preload="auto">
+            <source src="./socorro.mp3" type="audio/mpeg">
+        </audio>
+        <div id="playPauseBtn" class="play">
+            <img src="./img/notamusical.png" alt="Icono de música">
+        </div>
+    </div>
+
+    <p data-aos="fade-up" class="titulocontador">Faltan:</p>
+    <div class="contador">
+        <div class="bloque">
+            <div data-aos="fade-up" id="dias" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">Días</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="horas" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">horas</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="minutos" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">minutos</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="segundos" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">segundos</div>
+        </div>
+    </div>
+
+    <div class="datos-ubicacion">
+        <div>
+            <img data-aos="fade-down" src="./img-editable/icono1.png" alt="">
+        </div>
+        <div class="datos">
+            <div>
+                <p data-aos="fade-up">2:00 PM - Hacienda San Sebastián</p>
+                <p data-aos="fade-up">Km 3 vía Subachoque - El Rosal, Cundinamarca</p>
+                <a data-aos="fade-up" class="boton" href="https://maps.app.goo.gl/YGsAa95eF9q3Cgia7">CÓMO LLEGAR</a>
+          
+            </div>
+            <br>
+                  <img src="./img-editable/fecha.png" alt="">
+        </div>
+    </div>
+
+    <div class="novios">
+        <img src="./img-editable/fotos1.png" alt="">
+        <div class="icono2">
+            <img data-aos="fade-down" src="./img-editable/icono2.png" alt="">
+        </div>
+        <div class="icono3">
+            <img data-aos="fade-up" src="./img-editable/icono3.png" alt="">
+        </div>
+    </div>
+
+    <div class="timeline">
+        <p class="timeline-title">El gran día...</p>
+        <div class="iconos">
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/tulugar.png" alt="icono">
+                <p data-aos="fade-up">2:00 PM</p>
+                <P data-aos="fade-up" class="timing-text">Toma tu lugar</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/anillos.png" alt="icono">
+                <p data-aos="fade-up">3:00 PM</p>
+                <P data-aos="fade-up" class="timing-text">Ceremonia cristiana</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/copas.png" alt="icono">
+                <p data-aos="fade-up">4:00 PM</p>
+                <P data-aos="fade-up" class="timing-text">Family time</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/cena.png" alt="icono">
+                <p data-aos="fade-up">5:00 PM</p>
+                <P data-aos="fade-up" class="timing-text">Cena</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/fiesta.png" alt="icono">
+                <p data-aos="fade-up">6:00 PM</p>
+                <P data-aos="fade-up" class="timing-text">Game On!</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/vueltaacasa.png" alt="icono">
+                <p data-aos="fade-up">10:00 PM</p>
+                <P data-aos="fade-up" class="timing-text">Vuelta a casa</P>
+            </div>
+        </div>
+    </div>
+
+    <div id="section2" class="accordion">
+        <h3 data-aos="fade-up">Antes de que nos consultes...</h3>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿CÓMO ME VISTO?</button>
+            <div class="accordion-content">
+                <p>🤍 FORMAL.<br><br>ELEGANTES, PERO SIN COMPLICACIONES. NO NECESITAN COMPRAR NADA NUEVO, ¡SEGURO TIENEN ALGO LINDO EN SU CLÓSET! MUJERES: NO ES OBLIGATORIO VENIR EN VESTIDO, UN PANTALÓN ELEGANTE TAMBIÉN ES PERFECTO.<br><br>NOTITA: EL BLANCO Y SUS TONOS SIMILARES SON LOS ÚNICOS COLORES RESERVADOS.</p>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿QUÉ LES REGALO?</button>
+            <div class="accordion-content">
+                <p>¡LLUVIA DE SOBRES! NOS AYUDAS A DARLE UN EMPUJONCITO A ESTA NUEVA ETAPA 💙</p>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿CÓMO LLEGO AL LUGAR?</button>
+            <div class="accordion-content">
+                <p>NUESTRA CELEBRACIÓN SERÁ EN HACIENDA SAN SEBASTIÁN, UBICADA EN EL ROSAL, CUNDINAMARCA, FUERA DE BOGOTÁ. TE RECOMENDAMOS ESTAS OPCIONES:<br><br>🚙 ¡ARMA PARCHE CON OTROS INVITADOS Y COMPARTAN CARRO!<br><br>😂 SOBORNA CARIÑOSAMENTE A ALGUIEN PARA QUE TE LLEVE Y TE RECOJA.<br><br>🚕 UBER O TRANSPORTE PRIVADO.<br><br>🚌 EN FLOTA: PUEDES TOMAR FLOTA ÁGUILA DESDE EL PORTAL 80 HACIA EL ROSAL. TEN PRESENTE QUE DEBERÁS COORDINAR TRANSPORTE ADICIONAL HASTA LA HACIENDA.<br><br>¡OJO! PLANEA TU REGRESO CON TIEMPO, ¡NO QUEREMOS QUE TE QUEDES SIN TRANSPORTE!</p>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿DEBO IR ALMORZADO?</button>
+            <div class="accordion-content">
+                <p>¡SÍ! 😂 VEN BIEN ALMORZADO. DURANTE LA CELEBRACIÓN TENDREMOS SNACKS PARA PICAR, BEBIDAS FRÍAS Y CALIENTES, Y MÁS TARDE DISFRUTAREMOS DE NUESTRA CENA.<br><br>¡PERO OJO! DESPUÉS NO DIGAS QUE NO TE AVISAMOS.</p>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿PUEDO LLEVAR ACOMPAÑANTES O NIÑOS?</button>
+            <div class="accordion-content">
+                <p>NUESTRA CELEBRACIÓN SERÁ ÚNICAMENTE PARA LAS PERSONAS INVITADAS. LOS CUPOS SON PERSONALES Y NO CONTAMOS CON ESPACIO PARA ACOMPAÑANTES ADICIONALES NI NIÑOS. ¡GRACIAS POR COMPRENDER Y AYUDARNOS A CUIDAR CADA DETALLE DE NUESTRO DÍA!</p>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿QUÉ PASA SI TENGO MÁS DUDAS?</button>
+            <div class="accordion-content">
+                <p>¡ESCRÍBENOS! ESTAREMOS FELICES DE RESOLVERLAS. 🤍<br><br>ADEMÁS, CUANDO CONFIRMES TU ASISTENCIA, TE AGREGAREMOS A UN GRUPO DE WHATSAPP DONDE COMPARTIREMOS INFORMACIÓN MÁS DETALLADA SOBRE NUESTRA BODA.</p>
+                <br> <a target="_blank" class="boton2" href="https://wa.me/573183492441">📱 318 349 2441</a>
+                <br> <br>
+            </div>
+        </div>
+
+        <div class="icono4">
+            <img data-aos="fade-down" src="./img-editable/icono4.png" alt="">
+        </div>
+        <div class="icono5">
+            <img data-aos="fade-up" src="./img-editable/icono5.png" alt="">
+        </div>
+    </div>
+
+    <div class="forms">
+
+        <!-- PENDIENTE: pegar en "action" la URL del Apps Script de la planilla de Juan y Pau -->
+        <form name="asistenciaform" method="POST" action="https://script.google.com/macros/s/AKfycbyE3CUd0OW8WeHtdCfMYNBzW9ChkXo4uVFA44T-8dEU06sC8BOrLgJXWRVX2Hj6S-jEjQ/exec" class="formulario" id="asistenciaForm">
+
+            <label class="formtitle">Solo faltas tú, vienes?</label>
+
+            <!-- Cupos personales: cada invitado confirma solo por sí mismo -->
+            <input type="hidden" name="NUMERO_PERSONAS" id="numeroPersonas" value="1">
+
+            <div id="invitadosContainer">
+                <div class="invitado-bloque" data-invitado="1">
+                    <input type="text" name="NOMBRE_1" placeholder="Nombre" required>
+                    <input type="text" name="APELLIDO_1" placeholder="Apellido" required>
+                    <select name="ASISTENCIA_1" required>
+                        <option value="" disabled selected>¿Asistes?</option>
+                        <option value="Sí">Sí</option>
+                        <option value="No">No</option>
+                        <option value="Aún no lo decido">Aún no lo decido</option>
+                    </select>
+                    <select name="DIETA_1" required>
+                        <option value="" disabled selected>¿Alguna dieta especial?</option>
+                        <option value="Nada">Ninguna / Como de todo</option>
+                        <option value="Vegetariano">Vegetariano</option>
+                        <option value="Vegano">Vegano</option>
+                        <option value="Celíaco">Celíaco</option>
+                    </select>
+                    <textarea name="MENSAJE_1" placeholder="Déjales un mensaje o duda a los novios 🤍 (opcional)"></textarea>
+                </div>
+            </div>
+
+            <button type="submit" class="boton">ENVIAR</button>
+        </form>
+
+        <p data-aos="fade-up">RECUERDA COMPLETAR EL <br> FORMULARIO HASTA EL 31 DE DICIEMBRE.</p>
+    </div>
+
+    <div class="novios">
+        <img src="./img-editable/fotos2.png" alt="">
+        <div class="icono6">
+            <img data-aos="fade-up" src="./img-editable/icono6.png" alt="">
+        </div>
+    </div>
+
+    <div class="end">
+        <img data-aos="fade-up" src="./img-editable/manosanillos.png" alt="">
+        <h2 data-aos="fade-up">Juan &amp; Pau</h2>
+        <p data-aos="fade-down">Más valen dos que uno, <br> porque obtienen más fruto de su esfuerzo. <br> Si caen, el uno levanta al otro. <br> ¡Ay del que cae y no tiene quien lo levante! <br>
+            <br> Eclesiastés 4:9-10 (NVI)</p>
+    </div>
+
+    <footer>
+        <div class="contenido">
+            <div>
+                <img src="./img/logosiquiero.png" alt="icono si quiero">
+                <p>Hecho con &hearts; <br>
+                &#169; <b>Si,quiero!</b> - invitaciones inteligentes.
+                <br> Todos los derechos reservados.</p>
+            </div>
+            <div class="contenido-list">
+                <ul>
+                    <li><a target="_blank" href="https://www.instagram.com/siquiero.arg/"><i class="bi bi-instagram"></i></a></li>
+                    <li><a target="_blank" href="https://www.facebook.com/Invitaciones-web-112187784608681"><i class="bi bi-facebook"></i></a></li>
+                    <li><a target="_blank" href="mailto:siquiero.invitaciones@gmail.com"><i class="bi bi-envelope"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PENDIENTE: dentro de este .js poner la fecha nueva: 2027-01-26T14:00:00-05:00 (hora de Colombia) -->
+    <!-- Verificar: el nombre de archivo abajo tiene "countdwon" — si el archivo real
+         se llama "countdown.js" el contador no va a cargar. -->
+    <script src="./countdwon.js"></script>
+    <script src="./reproductor.js"></script>
+    <script src="./form.js"></script>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelement-and-player.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            AOS.init();
+
+            // Reproduce el audio apenas la persona hace el primer scroll
+            var audio = document.getElementById('myAudio');
+            function playOnScroll() {
+                audio.play().catch(function (e) {
+                    console.warn('El navegador bloqueó la reproducción automática', e);
+                });
+                document.removeEventListener('scroll', playOnScroll);
+            }
+            document.addEventListener('scroll', playOnScroll);
+
+            // Acordeón de preguntas frecuentes (uno abierto a la vez)
+            var headers = document.querySelectorAll('.accordion-header');
+            headers.forEach(function (header) {
+                header.addEventListener('click', function () {
+                    var item = header.parentElement;
+                    var yaEstabaActivo = item.classList.contains('active');
+                    headers.forEach(function (otroHeader) {
+                        otroHeader.parentElement.classList.remove('active');
+                    });
+                    if (!yaEstabaActivo) item.classList.add('active');
+                });
+            });
+
+            // Copiar CBU / alias al portapapeles
+            document.querySelectorAll('[data-copy]').forEach(function (el) {
+                el.addEventListener('click', function () {
+                    copiarAlPortapapeles(el.getAttribute('data-copy'));
+                });
+            });
+        });
+
+        function copiarAlPortapapeles(texto) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(texto)
+                    .then(function () { alert('Copiaste "' + texto + '" a tu portapapeles'); })
+                    .catch(function () { copiarAlPortapapeleFallback(texto); });
+            } else {
+                copiarAlPortapapeleFallback(texto);
+            }
+        }
+
+        function copiarAlPortapapeleFallback(texto) {
+            var tempInput = document.createElement('input');
+            document.body.appendChild(tempInput);
+            tempInput.value = texto;
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            alert('Copiaste "' + texto + '" a tu portapapeles');
+        }
+    </script>
+
+</body>
+</html>

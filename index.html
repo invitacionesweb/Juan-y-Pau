@@ -180,35 +180,37 @@
     <div class="forms">
 
         <!-- PENDIENTE: pegar en "action" la URL del Apps Script de la planilla de Juan y Pau -->
-        <form name="asistenciaform" method="POST" action="https://script.google.com/macros/s/AKfycbyE3CUd0OW8WeHtdCfMYNBzW9ChkXo4uVFA44T-8dEU06sC8BOrLgJXWRVX2Hj6S-jEjQ/exec" class="formulario" id="asistenciaForm">
+          <form name="asistenciaform" method="POST" action="https://script.google.com/macros/s/AKfycbyE3CUd0OW8WeHtdCfMYNBzW9ChkXo4uVFA44T-8dEU06sC8BOrLgJXWRVX2Hj6S-jEjQ/exec" class="formulario" id="asistenciaForm">
 
-            <label class="formtitle">Solo faltas tú, vienes?</label>
+            <label data-aos="fade-up" class="formtitle">Solo faltas tú, vienes?</label>
 
-            <!-- Cupos personales: cada invitado confirma solo por sí mismo -->
-            <input type="hidden" name="NUMERO_PERSONAS" id="numeroPersonas" value="1">
-
-            <div id="invitadosContainer">
-                <div class="invitado-bloque" data-invitado="1">
-                    <input type="text" name="NOMBRE_1" placeholder="Nombre" required>
-                    <input type="text" name="APELLIDO_1" placeholder="Apellido" required>
-                    <select name="ASISTENCIA_1" required>
-                        <option value="" disabled selected>¿Asistes?</option>
-                        <option value="Sí">Sí</option>
-                        <option value="No">No</option>
-                        <option value="Aún no lo decido">Aún no lo decido</option>
-                    </select>
-                    <select name="DIETA_1" required>
-                        <option value="" disabled selected>¿Alguna dieta especial?</option>
-                        <option value="Nada">Ninguna / Como de todo</option>
-                        <option value="Vegetariano">Vegetariano</option>
-                        <option value="Vegano">Vegano</option>
-                        <option value="Celíaco">Celíaco</option>
-                    </select>
-                    <textarea name="MENSAJE_1" placeholder="Déjales un mensaje o duda a los novios 🤍 (opcional)"></textarea>
-                </div>
+            <div class="radio-group">
+                <label class="radio-option">
+                    <input type="radio" name="ASISTENCIA" value="sí" required>
+                    <span>Sí</span>
+                </label>
+                <label class="radio-option">
+                    <input type="radio" name="ASISTENCIA" value="no">
+                    <span>No</span>
+                </label>
+          
             </div>
 
-            <button type="submit" class="boton">ENVIAR</button>
+            <input type="text" name="NOMBRE" placeholder="Nombre" required>
+            <input type="text" name="APELLIDO" placeholder="Apellido" required>
+
+            <select name="DIETA">
+                <option value="" disabled selected>¿Alguna dieta especial?</option>
+                <option value="Nada">Ninguna / Como de todo</option>
+                <option value="Vegetariano">Vegetariano</option>
+                <option value="Vegano">Vegano</option>
+                <option value="Celíaco">Celíaco</option>
+                <option value="Intolerante a la lactosa">Intolerante a la lactosa</option>
+            </select>
+
+            <textarea name="MENSAJE" placeholder="Déjales un mensaje o duda a los novios 🤍 (opcional)"></textarea>
+
+            <button type="submit" class="boton">Enviar</button>
         </form>
 
         <p data-aos="fade-up">RECUERDA COMPLETAR EL <br> FORMULARIO HASTA EL 31 DE DICIEMBRE.</p>
